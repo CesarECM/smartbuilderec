@@ -38,7 +38,7 @@ export function validarTiempos(tiemposData = [], duracionCurso = 0) {
     acc + (bloque.filas || []).reduce((s, f) => s + (parseInt(f.tiempo, 10) || 0), 0), 0);
 
   if (total < DURACION_MINIMA_MIN) {
-    errores.push(`La duración total (${total} min) es menor al mínimo normativo de ${DURACION_MINIMA_MIN} min para EC0217.01.`);
+    errores.push(`La duración total (${total} min) es menor al mínimo de ${DURACION_MINIMA_MIN} min.`);
   }
   if (duracionCurso > 0 && total !== duracionCurso) {
     errores.push(`La distribución de tiempos suma ${total} min pero la duración del curso es ${duracionCurso} min.`);

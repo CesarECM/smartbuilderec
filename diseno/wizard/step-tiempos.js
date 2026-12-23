@@ -1,5 +1,5 @@
 // ─── wizard/step-tiempos.js — Paso 15: Distribución de Tiempos ───────────────
-// La meta de minutos es la duración declarada en Paso 1 (mínimo 120 por norma).
+// La meta de minutos es la duración declarada en Paso 1 (mínimo 60).
 
 import { DURACION_MINIMA_MIN } from "./config.js";
 
@@ -237,7 +237,7 @@ export function getTemplate() {
           </div>
 
           <span class="error-msg" id="err-tiempos">
-            La suma total debe ser exactamente 120 minutos.
+            La suma total debe ser exactamente la duración indicada en el Paso 1.
           </span>
 
           <button class="btn-siguiente" id="btnGuardarTiempos">

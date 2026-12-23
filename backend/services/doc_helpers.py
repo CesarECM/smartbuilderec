@@ -95,8 +95,8 @@ def _validar_expediente(data) -> None:
         errores.append("Nombre del curso es obligatorio (Paso 1).")
     if not (data.datos.instructor or "").strip():
         errores.append("Nombre del instructor es obligatorio (Paso 1).")
-    if not data.datos.duracion or data.datos.duracion < 120:
-        errores.append("La duración debe ser mínimo 120 minutos según la norma EC0217 (Paso 1).")
+    if not data.datos.duracion or data.datos.duracion < 60:
+        errores.append("La duración debe ser mínimo 60 minutos (Paso 1).")
     if not data.datos.participantes or data.datos.participantes < 1:
         errores.append("El número de participantes es obligatorio (Paso 1).")
 

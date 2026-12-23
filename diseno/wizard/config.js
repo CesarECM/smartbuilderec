@@ -53,7 +53,7 @@ export const NAV_A_SECCION = {
 // ─── Restricciones normativas EC0217.01 ──────────────────────────────────────
 
 /** Duración mínima del curso en minutos exigida por la norma */
-export const DURACION_MINIMA_MIN = 120;
+export const DURACION_MINIMA_MIN = 60;
 
 /** Las 6 categorías de materiales / requerimientos del EC0217 */
 export const CATEGORIAS_MATERIALES = [

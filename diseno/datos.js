@@ -22,7 +22,7 @@ const campos = [
 { id: 'instructor',    errId: 'err-instructor',     tipo: 'texto' },
 { id: 'lugar',         errId: 'err-lugar',          tipo: 'texto' },
 { id: 'fecha',         errId: 'err-fecha',          tipo: 'texto' },
-{ id: 'duracion',      errId: 'err-duracion',       tipo: 'numero', min: 120 },
+{ id: 'duracion',      errId: 'err-duracion',       tipo: 'numero', min: 60 },
 { id: 'participantes', errId: 'err-participantes',  tipo: 'numero', min: 4 },
 { id: 'perfil',        errId: 'err-perfil',         tipo: 'texto' },
 { id: 'disenador',     errId: 'err-disenador',      tipo: 'texto' },
